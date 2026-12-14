@@ -8,7 +8,7 @@ omarchy theme install https://github.com/abdelkareemkobo/omarchy-cyberdyne-20xx-
 
 [![Sakr: a falcon with a silicon iris and emerald circuits in its feathers](backgrounds/1-sakr.jpg)](backgrounds/loops/1-sakr.mp4)
 
-**Sakr** · [10-second loop](backgrounds/loops/1-sakr.mp4)
+**Sakr** · [4-second intro](backgrounds/intros/1-sakr.mp4) · [8-second loop](backgrounds/loops/1-sakr.mp4)
 
 I named my [50M-parameter Arabic language model](https://huggingface.co/Abdelkareem/sakr-50m-arabic-base) صقر, Arabic for “falcon”. Here, a pulse travels from the falcon’s eye through the circuits in its feathers.
 
