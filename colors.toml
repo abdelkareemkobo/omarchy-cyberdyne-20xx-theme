@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# 2026-12-14: Omarchy adaptation of clerian's Cyberdyne 20XX
+# and Giles Cope's Cyberdyne 20XX Rust Edition.
+# https://github.com/gilescope/cyberdyne20xx/blob/master/themes/cyberdyne20xx-color-theme.json
+mode = "dark"
+
+accent = "#00ff9c"
+selection = "#311b92"
+muted = "#8988ca"
+
+background = "#101116"
+dark_background = "#0a0b0e"
+darker_background = "#000807"
+lighter_background = "#002212"
+
+foreground = "#00ff9c"
+dark_foreground = "#56b99e"
+light_foreground = "#66ffdd"
+bright_foreground = "#eeffff"
+
+red = "#ff5270"
+yellow = "#ffcb6b"
+orange = "#ff9100"
+green = "#00e676"
+cyan = "#00ffc8"
+blue = "#00b0ff"
+magenta = "#d57bff"
+brown = "#c17e70"
+
+bright_red = "#ff8396"
+bright_yellow = "#ffff00"
+bright_green = "#c3e88d"
+bright_cyan = "#89ddff"
+bright_blue = "#76c1ff"
+bright_magenta = "#ee6dff"
