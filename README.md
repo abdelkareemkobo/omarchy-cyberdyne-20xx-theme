@@ -1,14 +1,16 @@
 # Cyberdyne 20XX for Omarchy
 
-[![Sakr: a falcon with a silicon iris and emerald circuits in its feathers](backgrounds/1-sakr.png)](backgrounds/loops/1-sakr.mp4)
-
-**Sakr** · [10-second loop](backgrounds/loops/1-sakr.mp4) · [Desktop preview](preview.png)
-
-I named my [50M-parameter Arabic language model](https://huggingface.co/Abdelkareem/sakr-50m-arabic-base) صقر, Arabic for “falcon”. Here, a pulse travels from the falcon’s eye through the circuits in its feathers.
+![Cyberdyne 20XX on Omarchy: Neovim, btop, a file listing and Folio over the Sakr wallpaper](preview.png)
 
 ```sh
 omarchy theme install https://github.com/abdelkareemkobo/omarchy-cyberdyne-20xx-theme
 ```
+
+[![Sakr: a falcon with a silicon iris and emerald circuits in its feathers](backgrounds/1-sakr.png)](backgrounds/loops/1-sakr.mp4)
+
+**Sakr** · [10-second loop](backgrounds/loops/1-sakr.mp4)
+
+I named my [50M-parameter Arabic language model](https://huggingface.co/Abdelkareem/sakr-50m-arabic-base) صقر, Arabic for “falcon”. Here, a pulse travels from the falcon’s eye through the circuits in its feathers.
 
 With animations enabled, Omarchy plays the loop on AC and uses the still on battery. Switch wallpapers with `Super + Ctrl + W`.
 
