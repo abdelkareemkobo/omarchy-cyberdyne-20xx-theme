@@ -6,7 +6,7 @@
 omarchy theme install https://github.com/abdelkareemkobo/omarchy-cyberdyne-20xx-theme
 ```
 
-[![Sakr: a falcon with a silicon iris and emerald circuits in its feathers](backgrounds/1-sakr.png)](backgrounds/loops/1-sakr.mp4)
+[![Sakr: a falcon with a silicon iris and emerald circuits in its feathers](backgrounds/1-sakr.jpg)](backgrounds/loops/1-sakr.mp4)
 
 **Sakr** · [10-second loop](backgrounds/loops/1-sakr.mp4)
 
@@ -16,8 +16,8 @@ With animations enabled, Omarchy plays the loop on AC and uses the still on batt
 
 | [HexEngine](https://github.com/abdelkareemkobo/hexengine) · On-device inference | [QARI](https://arxiv.org/abs/2506.02295) · Arabic OCR |
 | --- | --- |
-| [![An exploded processor stack with a bridge between its compute blocks](backgrounds/2-hexengine.png)](backgrounds/2-hexengine.png) | [![The Arabic letter ض resolving into a grid of pixels](backgrounds/3-qari.png)](backgrounds/3-qari.png) |
+| [![An exploded processor stack with a bridge between its compute blocks](backgrounds/2-hexengine.jpg)](backgrounds/2-hexengine.jpg) | [![The Arabic letter ض resolving into a grid of pixels](backgrounds/3-qari.png)](backgrounds/3-qari.png) |
 
 The palette is an Omarchy adaptation of [clerian’s Cyberdyne 20XX](https://github.com/clerian-code/cyberdyne20xx) via [Giles Cope’s Rust Edition](https://github.com/gilescope/cyberdyne20xx). [GPL-3.0](LICENSE).
 
-Artwork generated with Codex’s image tool under GPT‑6.3 Astra direction, then upscaled to 2880 × 1800 with [Philip Hofmann’s 2× NomosUni SPAN](https://huggingface.co/Phips/2xNomosUni_span_multijpg) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Sakr animated with [fframes](https://github.com/dmtrKovalenko/fframes).
+Artwork generated with Gemini image generation (Sakr, HexEngine, 3840 × 2400 via Real-ESRGAN General x4v3) and Codex image generation (QARI, 2880 × 1800 via [Philip Hofmann’s 2× NomosUni SPAN](https://huggingface.co/Phips/2xNomosUni_span_multijpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Sakr animated with [fframes](https://github.com/dmtrKovalenko/fframes).
